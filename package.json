@@ -1,0 +1,26 @@
+{
+  "name": "firstkoaapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "my-first-koa.js",
+  "scripts": {
+    "test": "echo starting koa app && node my-first-koa.js"
+  },
+  "keywords": [],
+  "author": "SilverDev",
+  "license": "ISC",
+  "dependencies": {
+    "@koa/router": "^14.0.0",
+    "koa": "^3.1.1",
+    "koa-helmet": "^8.0.1",
+    "koa-pug": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "@koa/router": "^14.0.0",
+    "koa": "^3.1.1",
+    "koa-helmet": "^8.0.1",
+    "koa-pug": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  }
+}

@@ -1,0 +1,14 @@
+doctype html
+html(lang="en")
+ head
+  title= title
+ body
+  include navbar.pug
+  h1 Feed
+  block content
+   each pst in posts
+    div.post
+     h2.title
+      - var id = pst.id
+      a(href='posts/'+id)= pst.title
+     p= pst.content.substring(0,6)

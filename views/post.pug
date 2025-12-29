@@ -1,0 +1,13 @@
+doctype html
+html(lang="en")
+ head
+  title= title
+ body
+  include navbar.pug
+  h1 Post
+  block content
+   each pst in post
+    div.postWrap
+     h2= pst.title
+     p= pst.content
+

@@ -3,6 +3,7 @@ const Router = require('@koa/router');
 const Pug = require('koa-pug');
 const helmet = require('koa-helmet');
 const sqlite3 = require('sqlite3').verbose();
+const loginRouter = require('./routes/login-router');
 
 const app = new Koa();
 const router = new Router();
@@ -93,12 +94,11 @@ router.get('/posts/:id', async (ctx) => {
 // Set Route for posts by month
 
 // Set Route for signing in
-    const login = () =>{
-        
-    };
 
-// Use the router
+
+// Use the routers
 app.use(router.routes()).use(router.allowedMethods());
+app.use(loginRouter.routes()).use(loginRouter.allowedMethods());
 
 // Start the server
 app.listen(3000, () => {

@@ -4,13 +4,15 @@
   "description": "",
   "main": "my-first-koa.js",
   "scripts": {
-    "test": "echo starting koa app && node my-first-koa.js"
+    "test": "echo starting koa app && node my-first-koa.js",
+    "build": "grunt"
   },
   "keywords": [],
   "author": "SilverDev",
   "license": "ISC",
   "dependencies": {
     "@koa/router": "^14.0.0",
+    "grunt": "^1.6.1",
     "koa": "^3.1.1",
     "koa-helmet": "^8.0.1",
     "koa-pug": "^5.1.1",
@@ -19,9 +21,12 @@
   "devDependencies": {
     "@koa/router": "^14.0.0",
     "dotenv": "^17.2.3",
+    "grunt-cli": "^1.5.0",
+    "grunt-contrib-sass": "^2.0.0",
     "koa": "^3.1.1",
     "koa-helmet": "^8.0.1",
     "koa-pug": "^5.1.1",
+    "sass": "^1.97.1",
     "sqlite3": "^5.1.7"
   }
 }

@@ -1,16 +1,22 @@
+require('dotenv').config;
 const Koa = require('koa');
 const Router = require('@koa/router');
 const Pug = require('koa-pug');
 const helmet = require('koa-helmet');
+const sqlite3 = require('sqlite3').verbose();
 //import routes
 const indexRouter = require('./routes/index-router');
 const aboutRouter = require('./routes/about-router');
 const feedRouter = require('./routes/feed-router');
 const postRouter = require('./routes/post-router');
 const loginRouter = require('./routes/login-router');
+const {getDB, setDB} = require('./modules/data.js');
+// Declare Globals
+let PORT = process.env.PORT || 3000;
 // Initialize app 
 const app = new Koa();
 const router = new Router();
+
 // use helmet for security
 app.use(helmet());
 
@@ -19,7 +25,12 @@ const pug = new Pug({
 	viewPath: './views',
 	app: app
 });
-// database api
+// add database connection to context for use in routes
+setDB();
+app.use(async (ctx, next) => {
+    ctx.db = getDB();
+    await next();
+});
 
 // Use the routers
 app.use(indexRouter.routes()).use(indexRouter.allowedMethods());
@@ -29,7 +40,7 @@ app.use(postRouter.routes()).use(postRouter.allowedMethods());
 app.use(loginRouter.routes()).use(loginRouter.allowedMethods());
 
 // Start the server
-app.listen(3000, () => {
-	console.log('Server is running on http://localhost:3000');
+app.listen(PORT, () => {
+	console.log('Server is running on http://localhost:'+PORT);
 });
 

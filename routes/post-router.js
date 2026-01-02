@@ -1,23 +1,17 @@
 //post-router.js individule post selection module
+
 const Router = require('@koa/router');
 const router = new Router();
 const sqlite3 = require('sqlite3').verbose();
 
 // Connect to the SQLite database
-const db = new sqlite3.Database('./db/blog.sqlite', (err) => {
-        if (err) {
-                console.error('Error connecting to the database:', err.message);
-        } else {
-                console.log('Connected to the SQLite database.');
-        }
-});
 
 router.get('/posts/:id', async (ctx) => {
 //      console.log("This is id value outside of async getPosts: "+ctx.params.id);
     const getPosts = () => {
         return new Promise((resolve, reject) => {
 //              console.log("This is id value before query: "+id);
-            db.all("SELECT * FROM Posts WHERE id='"+ctx.params.id+"'", [], (error, rows) => {
+            ctx.db.all("SELECT * FROM Posts WHERE id='"+ctx.params.id+"'", [], (error, rows) => {
                 if (error) {
                     reject(error); // Reject the promise on error
                 } else {

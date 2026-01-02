@@ -1,22 +1,12 @@
 //feed-router.js feed page router module
 const Router = require('@koa/router');
 const router = new Router();
-const sqlite3 = require('sqlite3').verbose();
-
-// Connect to the SQLite database
-const db = new sqlite3.Database('./db/blog.sqlite', (err) => {
-        if (err) {
-                console.error('Error connecting to the database:', err.message);
-        } else {
-                console.log('Connected to the SQLite database.');
-        }
-});
 
 //feed route
 router.get('/posts', async (ctx) => {
     const getPosts = () => {
         return new Promise((resolve, reject) => {
-            db.all("SELECT * FROM Posts", [], (error, rows) => {
+           ctx.db.all("SELECT * FROM Posts", [], (error, rows) => {
                 if (error) {
                     reject(error); // Reject the promise on error
                 } else {

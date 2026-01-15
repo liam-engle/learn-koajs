@@ -12,6 +12,7 @@
   "license": "ISC",
   "dependencies": {
     "@koa/router": "^14.0.0",
+    "dotenv": "^17.2.3",
     "grunt": "^1.6.1",
     "koa": "^3.1.1",
     "koa-helmet": "^8.0.1",
@@ -20,7 +21,6 @@
   },
   "devDependencies": {
     "@koa/router": "^14.0.0",
-    "dotenv": "^17.2.3",
     "grunt-cli": "^1.5.0",
     "grunt-contrib-sass": "^2.0.0",
     "koa": "^3.1.1",

@@ -11,8 +11,9 @@ This application is in no way secure enough to store secrets or
 Personally Identifiable Information (PII). 
 ## DO NOT STORE PII ON THIS APPLICATION
 ## ISSUES
-- Needs environment variables 
+- Needs environment variables (dotenv is defaulting despite module and
+file existing.
 - Needs login logic
 - Needs post-create
 - Needs post-submit
-- Needs a route for css sheet
+- Would like a better solution for css of posts

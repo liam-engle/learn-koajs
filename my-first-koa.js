@@ -4,6 +4,7 @@ const Router = require('@koa/router');
 const Pug = require('koa-pug');
 const helmet = require('koa-helmet');
 const sqlite3 = require('sqlite3').verbose();
+const serve = require('koa-static');
 //import routes
 const indexRouter = require('./routes/index-router');
 const aboutRouter = require('./routes/about-router');
@@ -31,7 +32,8 @@ app.use(async (ctx, next) => {
     ctx.db = getDB();
     await next();
 });
-
+// Static CSS Route
+app.use(serve('views/css'));
 // Use the routers
 app.use(indexRouter.routes()).use(indexRouter.allowedMethods());
 app.use(aboutRouter.routes()).use(aboutRouter.allowedMethods());

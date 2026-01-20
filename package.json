@@ -11,13 +11,13 @@
   "author": "SilverDev",
   "license": "ISC",
   "dependencies": {
+    "@dotenvx/dotenvx": "^1.51.4",
     "@koa/router": "^14.0.0",
-    "dotenv": "^17.2.3",
     "grunt": "^1.6.1",
     "koa": "^3.1.1",
     "koa-helmet": "^8.0.1",
     "koa-pug": "^5.1.1",
-    "sqlite3": "^5.1.7"
+    "tar": "^7.5.3"
   },
   "devDependencies": {
     "@koa/router": "^14.0.0",
@@ -28,6 +28,6 @@
     "koa-pug": "^5.1.1",
     "koa-static": "^5.0.0",
     "sass": "^1.97.1",
-    "sqlite3": "^5.1.7"
+    "sqlite3": "^5.0.2"
   }
 }

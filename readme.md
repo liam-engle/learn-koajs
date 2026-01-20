@@ -11,8 +11,7 @@ This application is in no way secure enough to store secrets or
 Personally Identifiable Information (PII). 
 ## DO NOT STORE PII ON THIS APPLICATION
 ## ISSUES
-- Needs environment variables (dotenv is defaulting despite module and
-file existing.
+- Complete Environment variables
 - Needs login logic
 - Needs post-create
 - Needs post-submit

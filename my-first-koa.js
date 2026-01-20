@@ -1,4 +1,4 @@
-require('dotenv').config;
+require('@dotenvx/dotenvx').config({path:'./.env'});
 const Koa = require('koa');
 const Router = require('@koa/router');
 const Pug = require('koa-pug');
@@ -13,6 +13,7 @@ const postRouter = require('./routes/post-router');
 const loginRouter = require('./routes/login-router');
 const {getDB, setDB} = require('./modules/data.js');
 // Declare Globals
+//console.log(process.env.PORT);
 let PORT = process.env.PORT || 3000;
 // Initialize app 
 const app = new Koa();

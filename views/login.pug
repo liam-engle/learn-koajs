@@ -7,8 +7,8 @@ html(lang="en")
    include navbar.pug
     h1= title
    form(role='form' method='POST' action='login')
-    label(for='name')= Name: 
+    label(for='name')= "Name: " 
     input.formControlName(type='text' placeholder='name' name='name')
-    label(for='password')= Password: 
+    label(for='password')= "Password: "
     input.formControlPass(type='password' placeholder='Password' name='password')
-    button.submit(type='submit')= Submit
+    button.submit(type='submit')= "Submit"

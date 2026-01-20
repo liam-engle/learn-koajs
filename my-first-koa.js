@@ -44,6 +44,6 @@ app.use(loginRouter.routes()).use(loginRouter.allowedMethods());
 
 // Start the server
 app.listen(PORT, () => {
-	console.log('Server is running on http://localhost:'+PORT);
+	console.log('Server is running on '+process.env.DOMAIN+':'+PORT);
 });
 

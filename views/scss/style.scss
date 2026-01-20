@@ -3,3 +3,12 @@ $main_color:green;
 body{
   background-color: $main_color; 
 }
+form{
+  display: flex;
+  align-items:center;
+  flex-flow:column;
+}
+nav.navbar ul{
+  display: flex;
+  justify-content: space-evenly;
+}

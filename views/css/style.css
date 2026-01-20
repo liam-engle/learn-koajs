@@ -2,4 +2,15 @@ body {
   background-color: green;
 }
 
+form {
+  display: flex;
+  align-items: center;
+  flex-flow: column;
+}
+
+nav.navbar ul {
+  display: flex;
+  justify-content: space-evenly;
+}
+
 /*# sourceMappingURL=style.css.map */

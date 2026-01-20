@@ -1,3 +1,4 @@
 # Ignore files that are custom scripts or otherwise unrelated to the functionality or development of this Koa JS project
 /scripts
 .env
+/node_modules

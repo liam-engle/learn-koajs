@@ -2,3 +2,7 @@
 /scripts
 .env
 /node_modules
+.vimrc
+.vim/*
+.vim
+

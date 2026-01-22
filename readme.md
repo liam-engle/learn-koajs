@@ -12,7 +12,5 @@ Personally Identifiable Information (PII).
 ## DO NOT STORE PII ON THIS APPLICATION
 ## ISSUES
 - Complete Environment variables
-- Needs login logic
-- Needs post-create
-- Needs post-submit
-- Would like a better solution for css of posts
+- Needs post form
+- Needs session tokens for form submittion

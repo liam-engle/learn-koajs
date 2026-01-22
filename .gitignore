@@ -5,4 +5,5 @@
 .vimrc
 .vim/*
 .vim
-
+*.swp
+*.tmp

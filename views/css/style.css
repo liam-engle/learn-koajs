@@ -11,6 +11,7 @@ form {
 nav.navbar ul {
   display: flex;
   justify-content: space-evenly;
+  list-style-type: none;
 }
 
 /*# sourceMappingURL=style.css.map */

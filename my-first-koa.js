@@ -44,8 +44,8 @@ app.use(aboutRouter.routes()).use(aboutRouter.allowedMethods());
 app.use(feedRouter.routes()).use(feedRouter.allowedMethods());
 app.use(postRouter.routes()).use(postRouter.allowedMethods());
 app.use(loginRouter.routes()).use(loginRouter.allowedMethods());
-app.use(postCreateRouter.routes()).use(postCreateRouter.allowedMethods());
 app.use(postSubmitRouter.routes()).use(postSubmitRouter.allowedMethods());
+app.use(postCreateRouter.routes()).use(postCreateRouter.allowedMethods());
 // Start the server
 app.listen(PORT, () => {
 	console.log('Server is running on '+process.env.DOMAIN+':'+PORT);
